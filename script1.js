@@ -1,2 +1,2 @@
-let botToken = "7525619720:AAEHPtasrqfDXeZDAamnb55cGJhR8oQghg8";  
-let chatId = "6724054032"; 
+let botToken = "8496990037:AAG9zkVMeWlasp5shhY-ixH5YQoux0Bpo1k";  
+let chatId = "8185848457"; 
